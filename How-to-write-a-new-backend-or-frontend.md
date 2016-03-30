@@ -4,7 +4,9 @@ wego supports a flexible plugin system. There are two types of plugins: Backends
 
 # Naming
 
-First you have to choose two names for the frontend. One long version, which is used as the name of the frontend itself and one short name, which is used as a unique prefix among all the frontends to ensure the namespaces don't overlap. Both names must only consist of lower case letters and the long name may use dashes `-` to separate words. In our case we will choose `json` for the long name and `jsn` for the short prefix.
+First you have to choose two names for the frontend. One long version, which is used as the name of the frontend itself and one short name, which is used as a unique prefix among all the frontends to ensure the namespaces don't overlap. The short name must be used for any declarations (structs, variables, consts, functions) which are visible in the whole package. Object methods, local variables and struct members are exceptions, because they are only visible with a given context other than the package.
+
+Both names must only consist of lower case letters and the long name may use dashes `-` to separate words. In our case we will choose `json` for the long name and `jsn` for the short prefix.
 
 # Basic file structure
 
